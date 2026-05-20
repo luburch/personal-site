@@ -1,0 +1,4 @@
+extensions/
+.claude/
+argv.json
+memory/
